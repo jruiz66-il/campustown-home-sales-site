@@ -18,6 +18,8 @@ In total, there was 35,442 sales that were all recorded. However, when filtering
 
 Additionally, days-on- market is calculated by contracts_date (when an offer gets accepted and goes under contract) minus list_date (when the home was listed for sale) 
 
+In the docs, "data_description_sheet.md", there can be a data description sheet that describes each variable that is included in the datasets; additionally, it provides details and SQL queries used to find specific data information. 
+
 ## Tools Used
 
 GitHub Copilot on the GitHub Education -  "GitHub Copilot, Copilot Auto".
