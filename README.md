@@ -1,4 +1,4 @@
-# [Your site's title]
+# What do homes saled tell us across college towns? 
 
 ## Start here (delete this section before you submit)
 
@@ -28,11 +28,13 @@ Don't edit any of the five dataset files. Your site needs only the CSV file. The
 
 ## What this site is for
 
-_Replace this line with your site's question and audience, or a short description of the site._
+This site is for individuals who are looking to purchase a house specifically in college town areas. It allows users to examine 18 college towns across 11 campus areas. Users then can select a specific campus area and city to examine the number of sales there is within that area and then can also filter homes based on specific attributes such as bedrooms, garage, basement, and fireplace. 
+
+The site also provides general insights about which specific city has the highest median sale price based on the data; this allows users to get previous insights regarding where they want to purchase a house even before they have a preference. Allowing potential buyers to compare and contrast different prices and explore their options. Overall, this site aims to help prospective homebuyers make more informed decisions by providing insights regarding historical prices, days on market, and more.  
 
 ## Live site
 
-https://your-username.github.io/your-repo-name/
+jruiz66-il.github.io/homes-sales-final-guide-copilot/
 
 ## Data notes
 
@@ -40,12 +42,10 @@ _Replace this line. Say which rows you left out and why, and how each figure on 
 
 ## Tools we used
 
-_Replace this line with your AI coding agent or agents, and any libraries and other tools you used._
+GitHub Copilot on the GitHub Education -  "GitHub Copilot, Copilot Auto".
 
 ## Citation
 
 College-town home sales dataset, version 1.0 (2026). University of Illinois-Deloitte Foundation Center for Business Emerging Technologies. Data collected March 2026.
 
-## Who did what
 
-_For teams: replace this line with each member's name and what they did. If you worked alone, delete this section._
